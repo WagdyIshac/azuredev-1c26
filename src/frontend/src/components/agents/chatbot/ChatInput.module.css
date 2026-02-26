@@ -1,0 +1,45 @@
+.chatInputContainer {
+  background-color: var(--colorNeutralBackground3);
+  border-top: 1px solid var(--colorNeutralStroke1);
+}
+
+.uploadRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 0;
+}
+
+.hiddenFileInput {
+  display: none;
+}
+
+.selectedFileName {
+  color: var(--colorNeutralForeground2);
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+
+/* Customize the Fluent ChatInput container */
+.chatInputContainer > div:last-child {
+  padding: 12px;
+  border: none;
+  background-color: var(--colorNeutralBackground3);
+}
+
+/* Custom textarea height for the Fluent ChatInput */
+.chatInputContainer :global(.fui-ChatInput__textarea) {
+  max-height: 150px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* Customize the send button in Fluent ChatInput */
+.chatInputContainer :global(.fui-ChatInput__send-button) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
